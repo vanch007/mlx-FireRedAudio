@@ -163,3 +163,8 @@ python inference.py --task voice_design --instruction "温柔清晰的播音女�
 - This project is released under the [Apache 2.0 License](LICENSE).
 - Based on [FireRedAudio](https://github.com/FireRedTeam/FireRedAudio) by Xiaohongshu FireRedTeam.
 - Powered by Apple [MLX](https://github.com/ml-explore/mlx) and [mlx-lm](https://github.com/ml-explore/mlx-examples/tree/main/llms/mlx_lm).
+
+## Author
+
+- **X (Twitter)**: [@vanchYe](https://x.com/vanchYe) — Mac Local AI / Apple Silicon MLX benchmarks & ports
+- **GitHub**: [vanch007](https://github.com/vanch007)
